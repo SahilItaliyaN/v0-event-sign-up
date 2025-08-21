@@ -7,7 +7,6 @@ type SocialProvider = "google" | "apple" | "facebook"
 interface SocialAuthButtonsProps {
   providers?: SocialProvider[]
   onProviderClick?: (provider: SocialProvider) => void
-  size?: "sm" | "md" | "lg"
 }
 
 const providerIcons = {
@@ -43,16 +42,10 @@ const providerIcons = {
   ),
 }
 
-const sizeClasses = {
-  sm: "w-12 h-12",
-  md: "w-16 h-16",
-  lg: "w-20 h-20",
-}
 
 export function SocialAuthButtons({
   providers = ["apple", "google", "facebook"],
   onProviderClick,
-  size = "lg",
 }: SocialAuthButtonsProps) {
   return (
     <div className="space-y-4">
@@ -63,7 +56,7 @@ export function SocialAuthButtons({
           <Button
             key={provider}
             variant="outline"
-            className={`${sizeClasses[size]} rounded-lg border-2 bg-transparent hover:bg-gray-50`}
+            className={`w-16 h-16 rounded-lg border-2 bg-transparent hover:bg-gray-50`}
             onClick={() => onProviderClick?.(provider)}
           >
             {providerIcons[provider]}

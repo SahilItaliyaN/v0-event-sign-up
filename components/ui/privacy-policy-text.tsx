@@ -14,7 +14,7 @@ export function PrivacyPolicyText({
   return (
     <div className={className}>
       <p>
-        By clicking Continue or the Apple, Google, or Facebook icons, you agree to Eventbrite's{" "}
+        By clicking Continue, you agree to Eventbrite's{" "}
         <a href="#" className="text-blue-600 hover:underline">
           Terms of Service
         </a>{" "}
