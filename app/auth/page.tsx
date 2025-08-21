@@ -106,7 +106,8 @@ export default function AuthPage() {
 
             <Button
               type="submit"
-              className="w-full h-12 bg-orange-500 hover:bg-orange-600 text-white font-semibold text-base"
+              className="w-full h-12 bg-gradient-to-r from-[#7c3aed] via-[#7c3aed] to-[#5f2bd4]  text-white font-semibold text-base"
+              
               disabled={isLoading || !email}
             >
               {isLoading ? "Loading..." : "Continue"}
@@ -168,7 +169,7 @@ export default function AuthPage() {
 
             <Button
               type="submit"
-              className="w-full h-12 bg-orange-500 hover:bg-orange-600 text-white font-semibold text-base"
+              className="w-full h-12 bg-gradient-to-r from-[#7c3aed] via-[#7c3aed] to-[#5f2bd4] text-white font-semibold text-base"
               disabled={isLoading || !password}
             >
               {isLoading ? "Loading..." : "Continue"}

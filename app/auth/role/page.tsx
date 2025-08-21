@@ -56,7 +56,7 @@ export default function RolePage() {
         </div>
 
         {/* Main content */}
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 mb-10">
           <div className="w-full max-w-4xl">
             {/* Welcome section */}
             <div className="text-center mb-12">
@@ -78,13 +78,7 @@ export default function RolePage() {
                   <div className="mb-8">
                     <div className="w-24 h-24 md:w-32 md:h-32 mx-auto mb-6 rounded-full bg-orange-100 flex items-center justify-center">
                       <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-orange-200 flex items-center justify-center">
-                        <svg
-                          className="w-8 h-8 md:w-10 md:h-10 text-orange-600"
-                          fill="currentColor"
-                          viewBox="0 0 24 24"
-                        >
-                          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
-                        </svg>
+                        <img src="https://cdn-icons-png.flaticon.com/512/8541/8541284.png" alt="organizer" className="w-12 h-12" />
                       </div>
                     </div>
                   </div>
@@ -109,13 +103,7 @@ export default function RolePage() {
                   <div className="mb-8">
                     <div className="w-24 h-24 md:w-32 md:h-32 mx-auto mb-6 rounded-full bg-orange-100 flex items-center justify-center">
                       <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-orange-200 flex items-center justify-center">
-                        <svg
-                          className="w-8 h-8 md:w-10 md:h-10 text-orange-600"
-                          fill="currentColor"
-                          viewBox="0 0 24 24"
-                        >
-                          <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z" />
-                        </svg>
+                        <img src="https://static.thenounproject.com/png/organizer-icon-3293624-512.png" alt="organizer" className="w-12 h-12" />
                       </div>
                     </div>
                   </div>
