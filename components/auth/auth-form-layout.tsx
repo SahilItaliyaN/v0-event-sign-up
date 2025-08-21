@@ -1,13 +1,12 @@
 import type { ReactNode } from "react"
 
-interface AuthLayoutProps {
+interface AuthFormLayoutProps {
   children: ReactNode
 }
 
-export function AuthLayout({ children }: AuthLayoutProps) {
+export function AuthFormLayout({ children }: AuthFormLayoutProps) {
   return (
     <div className="min-h-screen relative flex items-center justify-center p-4">
-      {/* Background Image */}
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
