@@ -126,7 +126,7 @@ export default function RolePage() {
                     onClick={() => handleRoleSelect("organizer")}
                     disabled={isLoading}
                     variant="outline"
-                    className="w-full h-12 text-base font-medium border-2 border-gray-300 hover:bg-gray-50 hover:border-gray-400 transition-colors"
+                    className="w-full h-12 text-basie font-medium border-2 border-gray-300 hover:bg-gray-50 hover:border-gray-400 transition-colors"
                   >
                     Plan your best event ever
                   </Button>
